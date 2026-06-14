@@ -10,6 +10,7 @@ import scipy
 
 # pip install requests PyQt5 numpy pandas scipy (pobieranie i instalacja wszystkich bibliotek)
 
+
 class AnalizaLotto():
 
     def __init__(self,url):
