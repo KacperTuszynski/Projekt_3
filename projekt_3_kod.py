@@ -8,7 +8,7 @@ from numpy import random as numpy_random
 import pandas as pd
 import scipy
 
-# pip install requests PyQt5 numpy pandas scipy (pobieranie wszystkich bibliotek)
+# pip install requests PyQt5 numpy pandas scipy (pobieranie i instalacja wszystkich bibliotek)
 
 class AnalizaLotto():
 
